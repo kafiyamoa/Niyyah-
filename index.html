@@ -155,6 +155,17 @@
       text-overflow: ellipsis;
     }
 
+    .stat strong[data-completion] {
+      display: grid;
+      min-height: 2.4em;
+      place-items: center;
+      font-size: clamp(12px, 3.4vw, 16px);
+      line-height: 1.2;
+      white-space: normal;
+      overflow: visible;
+      text-overflow: clip;
+    }
+
     .stat span {
       color: rgba(117, 81, 76, .62);
       font-size: 12px;
@@ -526,6 +537,25 @@
       line-height: 1.5;
     }
 
+    .circle-activity {
+      margin-top: 22px;
+      padding: 20px;
+      border-radius: 24px;
+      background: linear-gradient(145deg, rgba(255,255,255,.50), rgba(240,232,218,.36));
+      border: 1px solid rgba(255, 255, 255, .72);
+      box-shadow: 0 16px 38px rgba(94, 74, 67, .08);
+    }
+
+    .circle-activity .choice {
+      font-family: inherit;
+      font-size: 14px;
+    }
+
+    .circle-activity textarea {
+      min-height: 104px;
+      resize: vertical;
+    }
+
     .info-stack {
       display: grid;
       gap: 14px;
@@ -621,6 +651,294 @@
       background: rgba(255, 255, 255, .44);
       font-size: 12px;
       font-weight: 760;
+    }
+
+    .feature-grid {
+      display: grid;
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .feature-button {
+      width: 100%;
+      padding: 18px;
+      text-align: left;
+      border-radius: 22px;
+      color: var(--cocoa);
+      background: rgba(255, 255, 255, .42);
+      border: 1px solid rgba(255, 255, 255, .68);
+      box-shadow: none;
+    }
+
+    .feature-button strong,
+    .feature-button span {
+      display: block;
+    }
+
+    .feature-button strong {
+      font-family: ui-serif, Georgia, serif;
+      font-size: 18px;
+      margin-bottom: 6px;
+    }
+
+    .feature-button span {
+      color: rgba(117, 81, 76, .68);
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 1.45;
+    }
+
+    .progress-list {
+      display: grid;
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .progress-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 8px 14px;
+      align-items: center;
+    }
+
+    .progress-row strong {
+      font-size: 14px;
+    }
+
+    .progress-row span {
+      color: var(--olive);
+      font-size: 13px;
+      font-weight: 760;
+    }
+
+    .progress-track {
+      grid-column: 1 / -1;
+      height: 9px;
+      overflow: hidden;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, .50);
+    }
+
+    .progress-track i {
+      display: block;
+      width: var(--value, 0%);
+      height: 100%;
+      border-radius: inherit;
+      background: linear-gradient(90deg, #a7aa8c, #efb3bb);
+    }
+
+    .day-list {
+      display: grid;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .day-card {
+      padding: 17px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, .38);
+      border: 1px solid rgba(255, 255, 255, .62);
+    }
+
+    .day-card .row {
+      align-items: flex-start;
+    }
+
+    .day-actions {
+      display: flex;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .day-actions button {
+      padding: 10px 12px;
+      font-size: 12px;
+      box-shadow: none;
+    }
+
+    .day-actions .complete {
+      color: white;
+      background: var(--olive);
+    }
+
+    .day-actions .skip {
+      color: var(--clay);
+      background: rgba(255, 255, 255, .48);
+    }
+
+    .status-note {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border-radius: 18px;
+      color: var(--olive);
+      background: rgba(113, 123, 91, .10);
+      border: 1px solid rgba(113, 123, 91, .16);
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    .compact-textarea {
+      min-height: 96px;
+    }
+
+    .share-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .share-grid button {
+      margin: 0;
+      padding: 14px 12px;
+      font-size: 13px;
+    }
+
+    .community-response {
+      margin-top: 12px;
+      padding: 16px;
+      border-radius: 20px;
+      color: rgba(117, 81, 76, .84);
+      background: rgba(255, 255, 255, .38);
+      border: 1px solid rgba(255, 255, 255, .62);
+      font: 500 16px/1.55 ui-serif, Georgia, serif;
+    }
+
+    .profile-summary {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-top: 18px;
+      padding: 16px;
+      border-radius: 22px;
+      background: rgba(255, 255, 255, .40);
+      border: 1px solid rgba(255, 255, 255, .66);
+    }
+
+    .avatar {
+      width: 52px;
+      height: 52px;
+      flex: 0 0 52px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      color: white;
+      background: var(--olive);
+      font: 700 17px/1 ui-serif, Georgia, serif;
+    }
+
+    .profile-summary strong,
+    .profile-summary span {
+      display: block;
+    }
+
+    .profile-summary span {
+      margin-top: 4px;
+      color: rgba(117, 81, 76, .66);
+      font-size: 13px;
+    }
+
+    .member-list {
+      display: grid;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .member-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 13px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, .36);
+      border: 1px solid rgba(255, 255, 255, .60);
+    }
+
+    .member-row .avatar {
+      width: 42px;
+      height: 42px;
+      flex-basis: 42px;
+      font-size: 14px;
+    }
+
+    .member-row .member-copy {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .member-row strong,
+    .member-row span {
+      display: block;
+    }
+
+    .member-row span {
+      margin-top: 3px;
+      color: rgba(117, 81, 76, .64);
+      font-size: 12px;
+    }
+
+    .invite-code {
+      margin-top: 14px;
+      padding: 18px;
+      text-align: center;
+      border-radius: 20px;
+      background: rgba(113, 123, 91, .10);
+      border: 1px dashed rgba(113, 123, 91, .38);
+      font: 700 27px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+      letter-spacing: 4px;
+      color: var(--olive);
+    }
+
+    .vocab-row {
+      margin-top: 14px;
+      padding: 18px;
+      border-radius: 22px;
+      background: rgba(255, 255, 255, .42);
+      border: 1px solid rgba(255, 255, 255, .66);
+    }
+
+    .vocab-row h3 {
+      font: 650 19px/1.2 ui-serif, Georgia, serif;
+    }
+
+    .vocab-actions {
+      display: flex;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .vocab-actions button {
+      width: auto;
+      padding: 9px 12px;
+      font-size: 12px;
+      box-shadow: none;
+    }
+
+    :focus-visible {
+      outline: 3px solid rgba(113, 123, 91, .52);
+      outline-offset: 3px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+      }
+    }
+
+    @media (prefers-contrast: more) {
+      :root {
+        --cocoa: #211917;
+        --clay: #4d312d;
+        --olive: #465035;
+        --line: rgba(62, 48, 45, .34);
+      }
+
+      .card, .entry, .info-block, .feature-button, .vocab-row {
+        border-color: rgba(62, 48, 45, .34);
+      }
     }
 
     .entry-logo {
@@ -780,6 +1098,7 @@
     <section id="home" class="screen">
       <h1 class="brand">NIYYAH</h1>
       <p class="subtitle">Begin with intention. Stay with one ayah.</p>
+      <button class="quiet" data-action="open-profile" data-profile-home-button>View profile</button>
 
       <div class="card">
         <p class="reference" data-current-reference></p>
@@ -793,6 +1112,32 @@
         <button class="primary" data-action="continue">Continue Reflection</button>
       </div>
       <button class="quiet" data-action="new-session">Begin a new session</button>
+
+      <div class="card">
+        <p class="eyebrow">Reflection rhythm</p>
+        <h2 class="title" data-reflection-streak-title></h2>
+        <p class="body" data-reflection-streak-message style="margin-top:12px"></p>
+      </div>
+
+      <div class="card">
+        <p class="eyebrow">Continue learning</p>
+        <h2 class="title">Journeys and challenges</h2>
+        <p class="source">Gentle structure for understanding a surah over time.</p>
+        <div class="feature-grid">
+          <button class="feature-button" data-action="open-learning">
+            <strong>Learning journeys</strong>
+            <span>Curated paths, surah challenges, and lessons remaining.</span>
+          </button>
+          <button class="feature-button" data-action="open-circles">
+            <strong>Study circles</strong>
+            <span>Learn with friends through shared progress, never rankings.</span>
+          </button>
+          <button class="feature-button" data-action="open-vocabulary">
+            <strong>My Qur'an vocabulary</strong>
+            <span>Review saved words, context, favorites, and personal notes.</span>
+          </button>
+        </div>
+      </div>
 
       <div class="card">
         <p class="eyebrow">My Favorite Ayahs</p>
@@ -911,6 +1256,14 @@
       <button class="primary" data-action="continue-after-finish">Continue to Next Surah</button>
       <button class="secondary" data-action="take-quiz">Take a Quick Quiz</button>
       <button class="secondary" data-action="open-review">Review Key Lessons</button>
+      <div class="card">
+        <p class="eyebrow">Community reflection</p>
+        <h3 class="title" style="font-size:22px">What lesson impacted you most?</h3>
+        <textarea id="community-response-text" class="compact-textarea" aria-label="Anonymous community reflection" placeholder="Share one short lesson anonymously..."></textarea>
+        <button class="secondary" data-action="submit-community-reflection">Share Anonymously</button>
+        <p class="status-note">Preview note: responses are stored only on this device until NIYYAH has a moderated backend.</p>
+        <div id="community-response-list"></div>
+      </div>
       <button class="quiet" data-action="back-home">Choose another surah</button>
     </section>
 
@@ -931,7 +1284,7 @@
             <p class="body" data-surah-historical-context></p>
           </div>
           <div class="info-block">
-            <strong>Top 3 Lessons</strong>
+            <strong>Key Lessons</strong>
             <p class="body" data-review-lessons></p>
           </div>
           <div class="info-block">
@@ -996,6 +1349,91 @@
       <button class="quiet" data-action="back-ayah">Back to ayah</button>
     </section>
 
+    <section id="discuss" class="screen">
+      <div class="top-actions">
+        <button class="back-button" data-action="back-journal">Back</button>
+        <p class="eyebrow">Discuss with a friend</p>
+      </div>
+      <div class="card">
+        <p class="reference" data-discussion-reference></p>
+        <h2 class="title">Carry the lesson into conversation</h2>
+        <p class="body" data-discussion-prompt style="margin-top:16px"></p>
+        <div class="share-grid">
+          <button class="secondary" data-share="whatsapp">WhatsApp</button>
+          <button class="secondary" data-share="messages">Messages</button>
+          <button class="secondary" data-share="instagram">Instagram</button>
+          <button class="secondary" data-share="copy">Copy Prompt</button>
+        </div>
+      </div>
+      <button class="primary" data-action="back-journal">View Saved Reflection</button>
+    </section>
+
+    <section id="learning" class="screen">
+      <div class="top-actions">
+        <button class="back-button" data-action="back-home">Back</button>
+        <p class="eyebrow">Learning journeys</p>
+      </div>
+      <h2 class="title">Grow with gentle structure</h2>
+      <div class="card">
+        <p class="eyebrow">Active challenge</p>
+        <h3 class="title" data-active-challenge-title style="font-size:22px"></h3>
+        <p class="body" data-active-challenge-summary style="margin-top:12px"></p>
+        <div class="progress-track" style="margin-top:18px"><i data-challenge-progress-bar></i></div>
+        <p class="source" data-challenge-progress-text></p>
+        <div id="challenge-day-list" class="day-list"></div>
+      </div>
+      <div class="card">
+        <p class="eyebrow">Curated paths</p>
+        <h3 class="title" style="font-size:22px">Choose a journey</h3>
+        <div id="journey-list" class="feature-grid"></div>
+      </div>
+    </section>
+
+    <section id="circles" class="screen">
+      <div class="top-actions">
+        <button class="back-button" data-action="back-home">Back</button>
+        <p class="eyebrow">Study circles</p>
+      </div>
+      <h2 class="title">Learn together, without comparison</h2>
+      <div id="circle-account-prompt"></div>
+      <div id="circle-dashboard"></div>
+      <div class="card">
+        <p class="eyebrow">Create a circle</p>
+        <input id="circle-name" class="mini-input" type="text" maxlength="40" placeholder="Circle name" aria-label="Circle name">
+        <input id="circle-description" class="mini-input" type="text" maxlength="120" placeholder="A short purpose for your circle" aria-label="Circle description">
+        <button class="primary" data-action="create-circle">Create Circle</button>
+        <div class="divider"></div>
+        <p class="eyebrow">Join with a code</p>
+        <input id="circle-code" class="mini-input" type="text" maxlength="6" autocapitalize="characters" placeholder="Enter 6-character code" aria-label="Circle invite code">
+        <button class="secondary" data-action="join-circle-code">Join Circle</button>
+        <button class="quiet" data-action="join-sample-circle">Use Demo Circle</button>
+        <p class="status-note">A real circle needs secure accounts and a backend. This preview stores circle data only on this device.</p>
+      </div>
+    </section>
+
+    <section id="profile" class="screen">
+      <div class="top-actions">
+        <button class="back-button" data-action="back-home">Back</button>
+        <p class="eyebrow">NIYYAH account</p>
+      </div>
+      <div id="profile-content"></div>
+    </section>
+
+    <section id="vocabulary" class="screen">
+      <div class="top-actions">
+        <button class="back-button" data-action="back-home">Back</button>
+        <p class="eyebrow">My Qur'an Vocabulary</p>
+      </div>
+      <h2 class="title">Words you are learning</h2>
+      <input id="vocab-search" class="search" type="search" placeholder="Search saved words" aria-label="Search saved vocabulary">
+      <div class="chip-row">
+        <button class="chip active" data-vocab-filter="all">All</button>
+        <button class="chip" data-vocab-filter="favorites">Favorites</button>
+        <button class="chip" data-vocab-filter="review">Review Mode</button>
+      </div>
+      <div id="vocabulary-bank-list"></div>
+    </section>
+
     <section id="journal" class="screen">
       <p class="eyebrow">Saved reflections</p>
       <h2 class="title">Journal</h2>
@@ -1038,6 +1476,11 @@
           <div class="stat"><strong data-favorite-count></strong><span>Favorites</span></div>
         </div>
       </div>
+      <div class="card">
+        <p class="eyebrow">Understanding progress</p>
+        <h2 class="title">Your learning rhythm</h2>
+        <div id="understanding-progress-list" class="progress-list"></div>
+      </div>
     </section>
 
     <nav aria-label="Main navigation" hidden>
@@ -1055,6 +1498,9 @@
           <div class="info-block"><strong>Meaning In This Context</strong><p class="body" data-word-context></p></div>
           <div class="info-block"><strong>Example Usage</strong><p class="body" data-word-example></p></div>
         </div>
+        <input id="word-note" class="mini-input" type="text" maxlength="180" placeholder="Add a personal note (optional)" aria-label="Personal vocabulary note">
+        <button class="secondary" data-action="favorite-word">Favorite Word</button>
+        <button class="primary" data-action="save-word">Save Word</button>
         <button class="primary" data-action="close-word-modal">Done</button>
       </div>
     </div>
@@ -1065,11 +1511,40 @@
     const ayahs = window.NIYYAH_DATA?.ayahs || window.NIYYAH_AYAHS || [];
     const surahs = window.NIYYAH_DATA?.surahs || window.NIYYAH_SURAHS || [];
 
+    function storedJSON(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        if (!raw) return fallback;
+        const parsed = JSON.parse(raw);
+        if (Array.isArray(fallback)) return Array.isArray(parsed) ? parsed : fallback;
+        if (fallback && typeof fallback === "object") {
+          return parsed && typeof parsed === "object" && !Array.isArray(parsed) ? parsed : fallback;
+        }
+        return parsed ?? fallback;
+      } catch {
+        try {
+          localStorage.removeItem(key);
+        } catch {
+          // Storage may be unavailable in a restricted browser context.
+        }
+        return fallback;
+      }
+    }
+
+    function storedNumber(key, fallback) {
+      try {
+        const value = Number(localStorage.getItem(key));
+        return Number.isFinite(value) ? value : fallback;
+      } catch {
+        return fallback;
+      }
+    }
+
     const state = {
-      currentIndex: Number(localStorage.getItem("niyyah-current-index") || 0),
-      completed: new Set(JSON.parse(localStorage.getItem("niyyah-completed") || "[]")),
-      reflections: JSON.parse(localStorage.getItem("niyyah-reflections") || "[]"),
-      streak: Number(localStorage.getItem("niyyah-streak") || 1),
+      currentIndex: storedNumber("niyyah-current-index", 0),
+      completed: new Set(storedJSON("niyyah-completed", [])),
+      reflections: storedJSON("niyyah-reflections", []),
+      reflectionDates: storedJSON("niyyah-reflection-dates", []),
       tafsirOpen: false,
       tafsirExpanded: false,
       activeScreen: "entry-choice",
@@ -1078,9 +1553,23 @@
       finishedSurahName: "",
       finishedSurahNumber: null,
       surahQuery: "",
-      favorites: JSON.parse(localStorage.getItem("niyyah-favorites") || "[]"),
-      vocabulary: JSON.parse(localStorage.getItem("niyyah-vocabulary") || "[]"),
-      memorization: JSON.parse(localStorage.getItem("niyyah-memorization") || "{}"),
+      favorites: storedJSON("niyyah-favorites", []),
+      vocabulary: storedJSON("niyyah-vocabulary", []),
+      memorization: storedJSON("niyyah-memorization", {}),
+      understandingViewed: new Set(storedJSON("niyyah-understanding-viewed", [])),
+      finishedSurahs: new Set(storedJSON("niyyah-finished-surahs", [])),
+      challengeProgress: storedJSON("niyyah-challenge-progress", {}),
+      activeChallengeID: localStorage.getItem("niyyah-active-challenge") || "mulk-7",
+      activeJourneyID: localStorage.getItem("niyyah-active-journey") || "juz-30",
+      profile: storedJSON("niyyah-profile", null),
+      circle: storedJSON("niyyah-circle", null),
+      communityReflections: storedJSON("niyyah-community-reflections", []),
+      circleActivity: storedJSON("niyyah-circle-activity", { answers: [], reflection: "", submitted: false }),
+      activeWordKey: null,
+      vocabularyQuery: "",
+      vocabularyFilter: "all",
+      revealedWords: new Set(),
+      lastDiscussion: storedJSON("niyyah-last-discussion", null),
       reviewSurahNumber: null,
       reflectionMode: localStorage.getItem("niyyah-reflection-mode") || "Meaning",
       reflectionMood: localStorage.getItem("niyyah-reflection-mood") || "Curious",
@@ -1193,6 +1682,24 @@
         simple: "Responsible for one's choices.",
         context: "Each person is responsible before Allah for what they believe and do.",
         example: "Remembering accountability helps us choose carefully."
+      },
+      sustainer: {
+        word: "Sustainer",
+        simple: "The One who maintains and provides for creation.",
+        context: "This describes Allah as the One every living being depends upon.",
+        example: "Allah is the Sustainer of all creation."
+      },
+      hypocrite: {
+        word: "Hypocrite",
+        simple: "A person whose outward claim does not match what is hidden inside.",
+        context: "In Qur'anic context, hypocrisy warns against showing faith while concealing rejection or dishonesty.",
+        example: "A believer asks Allah for sincerity and protection from hypocrisy."
+      },
+      repentance: {
+        word: "Repentance",
+        simple: "Returning to Allah after doing wrong.",
+        context: "Repentance includes regret, asking forgiveness, and sincerely trying to change.",
+        example: "Allah welcomes sincere repentance."
       }
     };
 
@@ -1205,6 +1712,52 @@
 
     const reflectionMoods = ["Curious", "Hopeful", "Comforted", "Challenged", "Grateful", "Quiet"];
     const journalFilters = ["All", "Dua", "Action", "This Week"];
+    const challenges = [
+      {
+        id: "mulk-7",
+        title: "7-Day Al-Mulk Journey",
+        summary: "Read, understand, and reflect on Surah Al-Mulk in seven calm sessions.",
+        days: [
+          ["Ayahs 1-5", "What do these ayahs teach about Allah's authority and creation?"],
+          ["Ayahs 6-10", "What warning or invitation stood out to you?"],
+          ["Ayahs 11-15", "How does accountability change the way we live?"],
+          ["Ayahs 16-20", "Where do you notice your dependence on Allah?"],
+          ["Ayahs 21-24", "What does provision teach you about trust?"],
+          ["Ayahs 25-27", "How should a believer respond when truth feels distant?"],
+          ["Ayahs 28-30", "What is the most important lesson you will carry forward?"]
+        ]
+      },
+      {
+        id: "juz30-10",
+        title: "10-Day Juz 30 Journey",
+        summary: "Build a broad understanding of Juz 30 through ten guided reflections.",
+        days: [
+          ["An-Naba to At-Takwir", "What image of the Hereafter stayed with you?"],
+          ["Al-Infitar to Al-Buruj", "What does accountability ask you to notice?"],
+          ["At-Tariq to Al-Ghashiyah", "How does creation point back to Allah?"],
+          ["Al-Fajr to Ash-Shams", "What shapes a purified heart?"],
+          ["Al-Layl to Ash-Sharh", "Where do hardship and hope meet?"],
+          ["At-Tin to Al-Bayyinah", "What does clear guidance require from us?"],
+          ["Az-Zalzalah to At-Takathur", "How should the next life shape today's priorities?"],
+          ["Al-'Asr to Quraysh", "What protects a person from loss?"],
+          ["Al-Ma'un to Al-Masad", "How are worship and character connected?"],
+          ["Al-Ikhlas to An-Nas", "What do these surahs teach about knowing and seeking Allah?"]
+        ]
+      }
+    ];
+
+    const journeys = [
+      { id: "juz-30", title: "Understanding Juz 30", description: "Short surahs, clear themes, and guided reflection.", surahs: surahs.filter(item => item.juzNumbers.includes(30)).map(item => item.id) },
+      { id: "trust", title: "Trust in Allah", description: "Selected ayahs on reliance, provision, and steadiness.", surahs: [1, 67, 93, 94, 112, 113, 114] },
+      { id: "patience", title: "Patience in the Qur'an", description: "A gentle path through endurance, prayer, and hope.", surahs: [68, 70, 73, 76, 89, 103] },
+      { id: "names", title: "Names of Allah", description: "Notice the names and attributes of Allah across selected surahs.", surahs: [1, 59, 67, 87, 112] }
+    ];
+
+    const communityExamples = {
+      108: ["Gratitude should lead me back to worship.", "Allah's gift is greater than the words of people."],
+      109: ["Clarity in faith can still be respectful.", "Sincerity means worship cannot be treated as a compromise."],
+      67: ["I depend on Allah even when I feel in control.", "Creation invites me to reflect instead of rushing."]
+    };
     const quizDistractorPool = [
       "A reminder to be sincere before Allah.",
       "A lesson about accountability and returning to Allah.",
@@ -1234,15 +1787,29 @@
     }
 
     function saveState() {
-      localStorage.setItem("niyyah-current-index", String(state.currentIndex));
-      localStorage.setItem("niyyah-completed", JSON.stringify([...state.completed]));
-      localStorage.setItem("niyyah-reflections", JSON.stringify(state.reflections));
-      localStorage.setItem("niyyah-streak", String(state.streak));
-      localStorage.setItem("niyyah-favorites", JSON.stringify(state.favorites));
-      localStorage.setItem("niyyah-vocabulary", JSON.stringify(state.vocabulary));
-      localStorage.setItem("niyyah-memorization", JSON.stringify(state.memorization));
-      localStorage.setItem("niyyah-reflection-mode", state.reflectionMode);
-      localStorage.setItem("niyyah-reflection-mood", state.reflectionMood);
+      try {
+        localStorage.setItem("niyyah-current-index", String(state.currentIndex));
+        localStorage.setItem("niyyah-completed", JSON.stringify([...state.completed]));
+        localStorage.setItem("niyyah-reflections", JSON.stringify(state.reflections));
+        localStorage.setItem("niyyah-reflection-dates", JSON.stringify(state.reflectionDates));
+        localStorage.setItem("niyyah-favorites", JSON.stringify(state.favorites));
+        localStorage.setItem("niyyah-vocabulary", JSON.stringify(state.vocabulary));
+        localStorage.setItem("niyyah-memorization", JSON.stringify(state.memorization));
+        localStorage.setItem("niyyah-understanding-viewed", JSON.stringify([...state.understandingViewed]));
+        localStorage.setItem("niyyah-finished-surahs", JSON.stringify([...state.finishedSurahs]));
+        localStorage.setItem("niyyah-challenge-progress", JSON.stringify(state.challengeProgress));
+        localStorage.setItem("niyyah-active-challenge", state.activeChallengeID);
+        localStorage.setItem("niyyah-active-journey", state.activeJourneyID);
+        localStorage.setItem("niyyah-profile", JSON.stringify(state.profile));
+        localStorage.setItem("niyyah-circle", JSON.stringify(state.circle));
+        localStorage.setItem("niyyah-community-reflections", JSON.stringify(state.communityReflections));
+        localStorage.setItem("niyyah-circle-activity", JSON.stringify(state.circleActivity));
+        localStorage.setItem("niyyah-last-discussion", JSON.stringify(state.lastDiscussion));
+        localStorage.setItem("niyyah-reflection-mode", state.reflectionMode);
+        localStorage.setItem("niyyah-reflection-mood", state.reflectionMood);
+      } catch {
+        // The preview remains usable when browser storage is unavailable.
+      }
     }
 
     function renderEntry() {
@@ -1326,6 +1893,368 @@
       return `${juzText} • Ayah ${position} of ${ayahsInSurah.length} in ${ayah.surahName}`;
     }
 
+    function localDateKey(value = new Date()) {
+      const date = value instanceof Date ? value : new Date(value);
+      if (Number.isNaN(date.getTime())) return "";
+      const year = date.getFullYear();
+      const month = String(date.getMonth() + 1).padStart(2, "0");
+      const day = String(date.getDate()).padStart(2, "0");
+      return `${year}-${month}-${day}`;
+    }
+
+    function reflectionDateKeys() {
+      const migrated = state.reflections
+        .map(entry => localDateKey(entry.savedAt || entry.date))
+        .filter(Boolean);
+      return [...new Set([...state.reflectionDates, ...migrated].filter(Boolean))];
+    }
+
+    function reflectionStreak() {
+      const dates = new Set(reflectionDateKeys());
+      if (!dates.size) return 0;
+      const cursor = new Date();
+      if (!dates.has(localDateKey(cursor))) {
+        cursor.setDate(cursor.getDate() - 1);
+        if (!dates.has(localDateKey(cursor))) return 0;
+      }
+      let count = 0;
+      while (dates.has(localDateKey(cursor))) {
+        count += 1;
+        cursor.setDate(cursor.getDate() - 1);
+      }
+      return count;
+    }
+
+    function streakMessage(days) {
+      if (days === 0) return "Begin your first reflection.";
+      if (days >= 365) return "A year of returning to reflection. May Allah keep the Qur'an close to your heart.";
+      if (days >= 30) return "A month of reflection. May Allah make this knowledge beneficial.";
+      if (days >= 7) return "A week of steady reflection. Continue gently and sincerely.";
+      return "May Allah increase you in beneficial knowledge.";
+    }
+
+    function percentOf(count, total) {
+      return total > 0 ? Math.min(100, Math.round((count / total) * 100)) : 0;
+    }
+
+    function renderReflectionStreak() {
+      const days = reflectionStreak();
+      document.querySelectorAll("[data-streak]").forEach(el => el.textContent = days);
+      document.querySelectorAll("[data-reflection-streak-title]").forEach(el => {
+        el.textContent = days === 1 ? "1 Day of Reflection" : `${days} Days of Reflection`;
+      });
+      document.querySelectorAll("[data-reflection-streak-message]").forEach(el => {
+        el.textContent = streakMessage(days);
+      });
+    }
+
+    function renderUnderstandingProgress() {
+      const reflectedAyahs = new Set(state.reflections.map(entry => entry.ayahID).filter(Boolean));
+      const metrics = [
+        ["Reading", percentOf(state.completed.size, ayahs.length)],
+        ["Understanding", percentOf(state.understandingViewed.size, ayahs.length)],
+        ["Reflection", percentOf(reflectedAyahs.size, ayahs.length)],
+        ["Surahs Finished", percentOf(state.finishedSurahs.size, surahs.length)]
+      ];
+      const list = document.getElementById("understanding-progress-list");
+      if (!list) return;
+      list.innerHTML = metrics.map(([label, value]) => `
+        <div class="progress-row">
+          <strong>${escapeHTML(label)}</strong>
+          <span>${value}%</span>
+          <div class="progress-track"><i style="--value:${value}%"></i></div>
+        </div>
+      `).join("");
+    }
+
+    function activeChallenge() {
+      return challenges.find(item => item.id === state.activeChallengeID) || challenges[0];
+    }
+
+    function renderLearning() {
+      const challenge = activeChallenge();
+      const statuses = state.challengeProgress[challenge.id] || {};
+      const completed = Object.values(statuses).filter(value => value === "Complete").length;
+      const progress = percentOf(completed, challenge.days.length);
+      document.querySelectorAll("[data-active-challenge-title]").forEach(el => el.textContent = challenge.title);
+      document.querySelectorAll("[data-active-challenge-summary]").forEach(el => el.textContent = challenge.summary);
+      document.querySelectorAll("[data-challenge-progress-bar]").forEach(el => el.style.setProperty("--value", `${progress}%`));
+      document.querySelectorAll("[data-challenge-progress-text]").forEach(el => {
+        const remaining = challenge.days.length - completed;
+        el.textContent = `${completed} of ${challenge.days.length} sessions complete • About ${remaining * 8} minutes remaining`;
+      });
+      const dayList = document.getElementById("challenge-day-list");
+      if (dayList) {
+        const challengePicker = `
+          <div class="chip-row">
+            ${challenges.map(item => `
+              <button class="chip${item.id === challenge.id ? " active" : ""}" data-challenge-id="${escapeHTML(item.id)}">${escapeHTML(item.title)}</button>
+            `).join("")}
+          </div>
+        `;
+        dayList.innerHTML = challengePicker + challenge.days.map((day, index) => {
+          const status = statuses[index] || "Incomplete";
+          return `
+            <article class="day-card">
+              <div class="row">
+                <div>
+                  <p class="eyebrow">Day ${index + 1}</p>
+                  <strong>${escapeHTML(day[0])}</strong>
+                </div>
+                <span class="tag">${escapeHTML(status)}</span>
+              </div>
+              <p class="body" style="margin-top:10px">${escapeHTML(day[1])}</p>
+              <div class="day-actions">
+                <button class="complete" data-challenge-day="${index}" data-challenge-status="Complete">Complete</button>
+                <button class="skip" data-challenge-day="${index}" data-challenge-status="Skipped">Skip</button>
+              </div>
+            </article>
+          `;
+        }).join("");
+      }
+
+      const journeyList = document.getElementById("journey-list");
+      if (journeyList) {
+        journeyList.innerHTML = journeys.map(journey => {
+          const completedSurahs = journey.surahs.filter(id => state.finishedSurahs.has(id)).length;
+          const value = percentOf(completedSurahs, journey.surahs.length);
+          const active = state.activeJourneyID === journey.id;
+          return `
+            <button class="feature-button" data-journey="${escapeHTML(journey.id)}">
+              <strong>${active ? "Current: " : ""}${escapeHTML(journey.title)}</strong>
+              <span>${escapeHTML(journey.description)} ${value}% complete.</span>
+            </button>
+          `;
+        }).join("");
+      }
+    }
+
+    function renderCircle() {
+      const dashboard = document.getElementById("circle-dashboard");
+      if (!dashboard) return;
+      const accountPrompt = document.getElementById("circle-account-prompt");
+      if (accountPrompt) {
+        accountPrompt.innerHTML = state.profile ? `
+          <div class="profile-summary">
+            <div class="avatar">${escapeHTML(profileInitials(state.profile.displayName))}</div>
+            <div>
+              <strong>${escapeHTML(state.profile.displayName)}</strong>
+              <span>@${escapeHTML(state.profile.username)} • Signed in for preview</span>
+            </div>
+          </div>
+        ` : `
+          <div class="card">
+            <p class="eyebrow">Account required</p>
+            <h3 class="title" style="font-size:22px">Create your small NIYYAH profile first</h3>
+            <p class="body" style="margin-top:12px">Circles need an account so your membership and progress can follow you across devices.</p>
+            <button class="primary" data-action="open-profile">Create Preview Account</button>
+          </div>
+        `;
+      }
+      if (!state.circle) {
+        dashboard.innerHTML = `
+          <div class="card">
+            <p class="eyebrow">Your circle</p>
+            <h3 class="title" style="font-size:22px">No circle joined yet</h3>
+            <p class="body" style="margin-top:12px">Create a private circle or join the preview circle to see shared progress without rankings.</p>
+          </div>
+        `;
+        return;
+      }
+      const circle = state.circle;
+      const progress = Math.min(100, Math.max(0, Number(circle.completionPercent) || 0));
+      const members = circle.members || sampleCircleMembers();
+      const activity = state.circleActivity || { answers: [], reflection: "", submitted: false };
+      const circleQuestions = circleActivityQuestions();
+      const answered = circleQuestions.filter((_, index) => activity.answers[index] !== undefined).length;
+      dashboard.innerHTML = `
+        <div class="card">
+          <p class="eyebrow">Circle dashboard</p>
+          <h3 class="title" style="font-size:22px">${escapeHTML(circle.name)}</h3>
+          <p class="body" style="margin-top:10px">${escapeHTML(circle.description)}</p>
+          <div class="info-stack">
+            <div class="info-block"><strong>Current Surah</strong><p class="body">${escapeHTML(circle.currentSurah)}</p></div>
+            <div class="info-block"><strong>Current Journey</strong><p class="body">${escapeHTML(circle.currentJourney)}</p></div>
+            <div class="info-block"><strong>Members</strong><p class="body">${circle.memberCount} of 20</p></div>
+            <div class="info-block"><strong>Active Today</strong><p class="body">${circle.activeToday} members completed today's reflection.</p></div>
+          </div>
+          <div class="progress-track" style="margin-top:18px"><i style="--value:${progress}%"></i></div>
+          <p class="source">Your circle is ${progress}% through ${escapeHTML(circle.currentSurah)}.</p>
+          ${circle.memberCount < 2 ? '<p class="status-note">Invite at least one friend to begin shared progress.</p>' : ""}
+          <div class="circle-activity">
+            <p class="eyebrow">Today's circle activity</p>
+            <h3 class="title" style="font-size:21px">Understand Al-Mulk together</h3>
+            <p class="body" style="margin-top:8px">${answered} of ${circleQuestions.length} questions answered. Explanations appear after each choice.</p>
+            ${circleQuestions.map((question, questionIndex) => {
+              const selected = activity.answers[questionIndex];
+              return `
+                <div class="info-block" style="margin-top:14px">
+                  <strong>Question ${questionIndex + 1}</strong>
+                  <p class="body">${escapeHTML(question.question)}</p>
+                  ${question.choices.map((choice, choiceIndex) => {
+                    const resultClass = selected === undefined ? "" : choiceIndex === question.answer ? " correct" : selected === choiceIndex ? " incorrect" : "";
+                    return `<button class="choice${resultClass}" data-circle-question="${questionIndex}" data-circle-choice="${choiceIndex}">${escapeHTML(choice)}</button>`;
+                  }).join("")}
+                  ${selected !== undefined ? `<p class="choice-note">${selected === question.answer ? "Yes. " : "Not quite. "}${escapeHTML(question.explanation)}</p>` : ""}
+                </div>
+              `;
+            }).join("")}
+            <div class="divider"></div>
+            <p class="eyebrow">Shared reflection</p>
+            <p class="body">What is one choice you can make more intentionally after reading this surah?</p>
+            <textarea id="circle-reflection" class="mini-input" placeholder="Write a short response for your circle...">${escapeHTML(activity.reflection || "")}</textarea>
+            <button class="secondary" data-action="save-circle-activity">${activity.submitted ? "Update My Response" : "Share With Circle"}</button>
+            <p class="status-note">${activity.submitted ? "Your response is shared in this preview." : "5 of 6 members have joined today's activity. No rankings, just learning together."}</p>
+          </div>
+          <div class="divider"></div>
+          <p class="eyebrow">Invite friends</p>
+          <p class="body">Share this code or invite link. Friends sign in, then join this circle.</p>
+          <div class="invite-code">${escapeHTML(circle.inviteCode || "MULK27")}</div>
+          <div class="share-grid">
+            <button class="secondary" data-circle-share="code">Copy Code</button>
+            <button class="secondary" data-circle-share="link">Copy Link</button>
+            <button class="secondary" data-circle-share="whatsapp">WhatsApp</button>
+            <button class="secondary" data-circle-share="messages">Messages</button>
+          </div>
+          <div class="divider"></div>
+          <p class="eyebrow">Members</p>
+          <div class="member-list">
+            ${members.map(member => `
+              <div class="member-row">
+                <div class="avatar" style="background:${escapeHTML(member.color)}">${escapeHTML(profileInitials(member.name))}</div>
+                <div class="member-copy">
+                  <strong>${escapeHTML(member.name)}</strong>
+                  <span>@${escapeHTML(member.username)}${member.owner ? " • Circle creator" : ""}</span>
+                </div>
+                <span class="tag">${member.active ? "Reflected today" : "Not yet today"}</span>
+              </div>
+            `).join("")}
+          </div>
+          <button class="quiet" data-action="leave-circle">Leave Circle</button>
+        </div>
+      `;
+    }
+
+    function profileInitials(name = "") {
+      return name.split(/\s+/).filter(Boolean).slice(0, 2).map(part => part[0]).join("").toUpperCase() || "N";
+    }
+
+    function usernameFromName(name = "") {
+      return name.toLowerCase().replace(/[^a-z0-9]+/g, "").slice(0, 18) || "niyyahlearner";
+    }
+
+    function generateInviteCode() {
+      const alphabet = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+      return Array.from({ length: 6 }, () => alphabet[Math.floor(Math.random() * alphabet.length)]).join("");
+    }
+
+    function sampleCircleMembers() {
+      return [
+        { name: state.profile?.displayName || "Marwah A.", username: state.profile?.username || "marwahreflects", owner: true, active: true, color: "#717b5b" },
+        { name: "Amina K.", username: "aminareads", active: true, color: "#bd6a76" },
+        { name: "Yusuf H.", username: "yusuflearns", active: false, color: "#8f7568" },
+        { name: "Sara M.", username: "sara.reflects", active: true, color: "#9a8f69" },
+        { name: "Maryam N.", username: "maryamnotes", active: true, color: "#a56f75" },
+        { name: "Omar R.", username: "omarquran", active: true, color: "#697765" }
+      ];
+    }
+
+    function circleActivityQuestions() {
+      return [
+        {
+          question: "What does the opening of Surah Al-Mulk emphasize?",
+          choices: ["Allah's complete authority", "A travel instruction", "A historical date"],
+          answer: 0,
+          explanation: "The opening directs attention to Allah's complete ownership and power over all things."
+        },
+        {
+          question: "Why does the surah invite us to look again at creation?",
+          choices: ["To notice order and purpose", "To count every star", "To compete with others"],
+          answer: 0,
+          explanation: "Repeated observation encourages humility and recognition of the precision in Allah's creation."
+        },
+        {
+          question: "Which response best applies the surah's lesson?",
+          choices: ["Living with accountability", "Avoiding every question", "Seeking public praise"],
+          answer: 0,
+          explanation: "Remembering that our choices matter encourages responsible, sincere action."
+        }
+      ];
+    }
+
+    function renderProfile() {
+      const content = document.getElementById("profile-content");
+      if (!content) return;
+      document.querySelectorAll("[data-profile-home-button]").forEach(button => {
+        button.textContent = state.profile ? `@${state.profile.username}` : "Create profile";
+      });
+      if (!state.profile) {
+        content.innerHTML = `
+          <div class="card">
+            <p class="eyebrow">Preview account</p>
+            <h2 class="title">Your NIYYAH profile stays simple</h2>
+            <p class="body" style="margin-top:12px">In the real app, use Sign in with Apple or Google. Then choose the small profile friends will see inside circles.</p>
+            <button class="secondary" data-action="preview-apple-signin">Continue with Apple</button>
+            <button class="secondary" data-action="preview-google-signin">Continue with Google</button>
+            <div class="divider"></div>
+            <input id="profile-name" class="mini-input" type="text" maxlength="40" placeholder="Display name" aria-label="Display name">
+            <input id="profile-username" class="mini-input" type="text" maxlength="20" placeholder="Username" aria-label="Username">
+            <button class="primary" data-action="create-profile">Create Preview Profile</button>
+            <button class="quiet" data-action="use-fake-profile">Show Marwah's Fake Account</button>
+          </div>
+        `;
+        return;
+      }
+      content.innerHTML = `
+        <div class="card">
+          <div class="profile-summary" style="margin-top:0">
+            <div class="avatar" style="width:64px;height:64px;flex-basis:64px;font-size:20px">${escapeHTML(profileInitials(state.profile.displayName))}</div>
+            <div>
+              <strong style="font-size:20px">${escapeHTML(state.profile.displayName)}</strong>
+              <span>@${escapeHTML(state.profile.username)}</span>
+            </div>
+          </div>
+          <div class="stats" style="margin-top:18px">
+            <div class="stat"><strong>${reflectionStreak()}</strong><span>Reflection days</span></div>
+            <div class="stat"><strong>${state.finishedSurahs.size}</strong><span>Surahs finished</span></div>
+          </div>
+          <div class="info-stack">
+            <div class="info-block"><strong>Current Journey</strong><p class="body">${escapeHTML(journeys.find(item => item.id === state.activeJourneyID)?.title || "Understanding Juz 30")}</p></div>
+            <div class="info-block"><strong>Circle</strong><p class="body">${escapeHTML(state.circle?.name || "No circle joined yet")}</p></div>
+            <div class="info-block"><strong>Privacy</strong><p class="body">Friends see your display name, username, circle progress, and whether you reflected today. Your private journal stays private.</p></div>
+          </div>
+          <button class="secondary" data-action="open-circles">View Study Circle</button>
+          <button class="quiet" data-action="remove-preview-profile">Sign Out of Preview</button>
+        </div>
+      `;
+    }
+
+    function renderCommunityReflections() {
+      const list = document.getElementById("community-response-list");
+      if (!list) return;
+      const surahNumber = state.finishedSurahNumber || currentAyah().surahNumber;
+      const examples = communityExamples[surahNumber] || [
+        "The lesson reminded me to slow down and reflect.",
+        "Understanding the context changed how I read the surah."
+      ];
+      const local = state.communityReflections
+        .filter(item => item.surahNumber === surahNumber)
+        .map(item => item.response);
+      list.innerHTML = [...local, ...examples].slice(0, 4)
+        .map(response => `<p class="community-response">“${escapeHTML(response)}”</p>`)
+        .join("");
+    }
+
+    function renderDiscussion() {
+      const discussion = state.lastDiscussion;
+      document.querySelectorAll("[data-discussion-reference]").forEach(el => {
+        el.textContent = discussion?.reference || currentAyah().reference;
+      });
+      document.querySelectorAll("[data-discussion-prompt]").forEach(el => {
+        el.textContent = discussion?.prompt || "What lesson impacted you most, and how could it shape one choice this week?";
+      });
+    }
+
     function render() {
       const readingAyah = currentAyah();
       const ayah = learningContextAyah();
@@ -1380,8 +2309,6 @@
       document.querySelectorAll("[data-current-tafsir-range]").forEach(el => el.textContent = rangeText);
       document.querySelectorAll("[data-current-prompt]").forEach(el => el.textContent = activeReflectionPrompt(readingAyah));
       document.querySelectorAll("[data-surah-progress]").forEach(el => el.textContent = surahProgressText(readingAyah));
-      document.querySelectorAll("[data-streak]").forEach(el => el.textContent = state.streak);
-
       const completion = `${state.completed.size} of ${ayahs.length} ayahs`;
       document.querySelectorAll("[data-completion]").forEach(el => el.textContent = completion);
       document.querySelectorAll("[data-journal-count]").forEach(el => el.textContent = state.reflections.length);
@@ -1412,8 +2339,16 @@
       renderSurahList();
       renderFavorites();
       renderVocabulary();
+      renderVocabularyBank();
       renderMemorizationControls();
       renderMemorizationStats();
+      renderReflectionStreak();
+      renderUnderstandingProgress();
+      renderLearning();
+      renderCircle();
+      renderProfile();
+      renderCommunityReflections();
+      renderDiscussion();
       renderFavoriteButton();
       renderQuiz();
       renderEntry();
@@ -1467,7 +2402,7 @@
 
     function explainableText(value = "") {
       const escaped = escapeHTML(value ?? "");
-      return escaped.replace(/\b(exalted|mercy|guidance|recompense|worship|faith|refuge|accountable)\b/gi, match => {
+      return escaped.replace(/\b(exalted|mercy|guidance|recompense|worship|faith|refuge|accountable|sustainer|hypocrite|repentance)\b/gi, match => {
         const key = match.toLowerCase();
         return `<button class="inline-word" data-word="${key}">${match}</button>`;
       });
@@ -1541,29 +2476,65 @@
     function openWord(wordKey) {
       const item = glossary[wordKey];
       if (!item) return;
+      state.activeWordKey = wordKey;
       document.querySelector("[data-word-title]").textContent = item.word;
       document.querySelector("[data-word-simple]").textContent = item.simple;
       document.querySelector("[data-word-context]").textContent = item.context;
       document.querySelector("[data-word-example]").textContent = item.example;
+      const existing = state.vocabulary.find(entry => entry.wordKey === wordKey);
+      document.getElementById("word-note").value = existing?.notes || "";
+      const favoriteButton = document.querySelector('[data-action="favorite-word"]');
+      favoriteButton.textContent = existing?.favorite ? "Remove Favorite" : "Favorite Word";
+      document.querySelector('[data-action="save-word"]').textContent = existing ? "Update Word" : "Save Word";
       document.getElementById("word-modal").hidden = false;
+    }
 
-      if (!state.vocabulary.some(entry => entry.wordKey === wordKey)) {
-        state.vocabulary.unshift({
-          wordKey,
-          word: item.word,
-          meaning: item.simple,
-          context: item.context,
-          date: new Date().toLocaleDateString()
-        });
-        saveState();
-        renderVocabulary();
-      }
+    function saveActiveWord() {
+      const wordKey = state.activeWordKey;
+      const item = glossary[wordKey];
+      if (!item) return;
+      const note = document.getElementById("word-note").value.trim();
+      const existingIndex = state.vocabulary.findIndex(entry => entry.wordKey === wordKey);
+      const existing = existingIndex >= 0 ? state.vocabulary[existingIndex] : null;
+      const entry = {
+        wordKey,
+        word: item.word,
+        meaning: item.simple,
+        context: item.context,
+        example: item.example,
+        exampleAyah: currentAyah().reference,
+        translationContext: currentAyah().translation,
+        notes: note,
+        favorite: existing?.favorite || false,
+        date: existing?.date || new Date().toLocaleDateString(),
+        savedAt: existing?.savedAt || new Date().toISOString()
+      };
+      if (existingIndex >= 0) state.vocabulary.splice(existingIndex, 1);
+      state.vocabulary.unshift(entry);
+      saveState();
+      renderVocabulary();
+      renderVocabularyBank();
+      showToast(existing ? "Vocabulary note updated" : "Word saved");
+      document.querySelector('[data-action="save-word"]').textContent = "Update Word";
+    }
+
+    function toggleActiveWordFavorite() {
+      const wordKey = state.activeWordKey;
+      if (!wordKey) return;
+      if (!state.vocabulary.some(entry => entry.wordKey === wordKey)) saveActiveWord();
+      const entry = state.vocabulary.find(item => item.wordKey === wordKey);
+      if (!entry) return;
+      entry.favorite = !entry.favorite;
+      document.querySelector('[data-action="favorite-word"]').textContent = entry.favorite ? "Remove Favorite" : "Favorite Word";
+      saveState();
+      renderVocabularyBank();
+      showToast(entry.favorite ? "Word added to favorites" : "Word removed from favorites");
     }
 
     function recentVocabularyCount() {
       const recent = new Date();
       recent.setDate(recent.getDate() - 7);
-      return state.vocabulary.filter(entry => new Date(entry.date) >= recent).length || state.vocabulary.length;
+      return state.vocabulary.filter(entry => new Date(entry.savedAt || entry.date) >= recent).length;
     }
 
     function renderVocabulary() {
@@ -1577,9 +2548,48 @@
         <article class="entry">
           <h3>${escapeHTML(entry.word)}</h3>
           <p class="body">${escapeHTML(entry.meaning)}</p>
-          <p class="source">${escapeHTML(entry.context)} • ${escapeHTML(entry.date)}</p>
+          <p class="source">${escapeHTML(entry.context)} • ${escapeHTML(entry.date || "")}</p>
         </article>
       `).join("");
+    }
+
+    function renderVocabularyBank() {
+      const list = document.getElementById("vocabulary-bank-list");
+      if (!list) return;
+      const query = state.vocabularyQuery.trim().toLowerCase();
+      const filtered = state.vocabulary.filter(entry => {
+        const matchesQuery = !query || [entry.word, entry.meaning, entry.context, entry.notes]
+          .join(" ").toLowerCase().includes(query);
+        const matchesFilter = state.vocabularyFilter === "all"
+          || (state.vocabularyFilter === "favorites" && entry.favorite)
+          || state.vocabularyFilter === "review";
+        return matchesQuery && matchesFilter;
+      });
+      document.querySelectorAll("[data-vocab-filter]").forEach(button => {
+        button.classList.toggle("active", button.dataset.vocabFilter === state.vocabularyFilter);
+      });
+      if (!filtered.length) {
+        list.innerHTML = '<div class="card empty">No saved words match this view yet.</div>';
+        return;
+      }
+      list.innerHTML = filtered.map(entry => {
+        const reviewHidden = state.vocabularyFilter === "review" && !state.revealedWords.has(entry.wordKey);
+        return `
+          <article class="vocab-row">
+            <div class="row">
+              <h3>${escapeHTML(entry.word)}</h3>
+              ${entry.favorite ? '<span class="tag">Favorite</span>' : ""}
+            </div>
+            ${reviewHidden
+              ? `<p class="source">Pause and recall the meaning before revealing it.</p><div class="vocab-actions"><button class="secondary" data-review-word="${escapeHTML(entry.wordKey)}">Reveal Meaning</button></div>`
+              : `<p class="body" style="margin-top:10px">${escapeHTML(entry.meaning)}</p>
+                 <p class="source">${escapeHTML(entry.context)}</p>
+                 ${entry.exampleAyah ? `<p class="source">Example: ${escapeHTML(entry.exampleAyah)}</p>` : ""}
+                 ${entry.notes ? `<p class="status-note">${escapeHTML(entry.notes)}</p>` : ""}`
+            }
+          </article>
+        `;
+      }).join("");
     }
 
     function renderFavorites() {
@@ -1605,6 +2615,7 @@
       const saved = state.favorites.some(item => item.ayahID === ayah.id);
       button.textContent = saved ? "♥" : "♡";
       button.title = saved ? "Remove favorite" : "Save favorite";
+      button.setAttribute("aria-label", saved ? "Remove favorite" : "Save favorite");
     }
 
     function toggleFavorite() {
@@ -1894,11 +2905,230 @@
     }
 
     function movePreviousAyah() {
-      state.currentIndex = state.currentIndex <= 0 ? ayahs.length - 1 : state.currentIndex - 1;
+      const surahNumber = currentAyah().surahNumber;
+      const firstIndexInSurah = ayahs.findIndex(ayah => ayah.surahNumber === surahNumber);
+      state.currentIndex = Math.max(state.currentIndex - 1, firstIndexInSurah);
       state.tafsirOpen = false;
       state.tafsirExpanded = false;
       render();
       show("ayah");
+    }
+
+    function setChallengeDay(dayIndex, status) {
+      const challenge = activeChallenge();
+      const progress = state.challengeProgress[challenge.id] || {};
+      progress[dayIndex] = progress[dayIndex] === status ? "Incomplete" : status;
+      state.challengeProgress[challenge.id] = progress;
+      render();
+      showToast(status === "Complete" ? "Reflection session completed" : "Session marked skipped");
+    }
+
+    function createCircle() {
+      if (!state.profile) {
+        show("profile");
+        showToast("Create your profile before starting a circle");
+        return;
+      }
+      const nameInput = document.getElementById("circle-name");
+      const descriptionInput = document.getElementById("circle-description");
+      const name = nameInput.value.trim();
+      const description = descriptionInput.value.trim();
+      if (!name) {
+        nameInput.focus();
+        return;
+      }
+      state.circle = {
+        id: crypto.randomUUID ? crypto.randomUUID() : String(Date.now()),
+        name,
+        description: description || "A private space to understand and reflect together.",
+        currentSurah: currentAyah().surahName,
+        currentJourney: activeChallenge().title,
+        memberCount: 1,
+        activeToday: reflectionStreak() > 0 ? 1 : 0,
+        inviteCode: generateInviteCode(),
+        members: [
+          {
+            name: state.profile.displayName,
+            username: state.profile.username,
+            owner: true,
+            active: reflectionStreak() > 0,
+            color: "#717b5b"
+          }
+        ],
+        completionPercent: percentOf(
+          ayahs.filter(item => item.surahNumber === currentAyah().surahNumber && state.completed.has(item.id)).length,
+          ayahs.filter(item => item.surahNumber === currentAyah().surahNumber).length
+        ),
+        createdDate: new Date().toISOString()
+      };
+      nameInput.value = "";
+      descriptionInput.value = "";
+      render();
+      showToast("Circle created on this device");
+    }
+
+    function joinSampleCircle() {
+      if (!state.profile) {
+        show("profile");
+        showToast("Create your profile before joining a circle");
+        return;
+      }
+      state.circle = {
+        id: "preview-al-mulk",
+        name: "Al-Mulk Reflection Circle",
+        description: "A gentle seven-day reflection journey with friends.",
+        currentSurah: "Surah Al-Mulk",
+        currentJourney: "7-Day Al-Mulk Journey",
+        memberCount: 6,
+        activeToday: 5,
+        inviteCode: "MULK27",
+        members: sampleCircleMembers(),
+        completionPercent: 72,
+        createdDate: new Date().toISOString()
+      };
+      render();
+      showToast("Preview circle joined");
+    }
+
+    function createProfile(useFake = false) {
+      const nameInput = document.getElementById("profile-name");
+      const usernameInput = document.getElementById("profile-username");
+      const displayName = useFake ? "Marwah A." : nameInput?.value.trim();
+      const username = useFake ? "marwahreflects" : usernameInput?.value.trim().replace(/^@/, "");
+      if (!displayName) {
+        nameInput?.focus();
+        return;
+      }
+      state.profile = {
+        id: crypto.randomUUID ? crypto.randomUUID() : String(Date.now()),
+        displayName,
+        username: username || usernameFromName(displayName),
+        createdAt: new Date().toISOString()
+      };
+      render();
+      showToast(useFake ? "Fake account ready" : "Preview profile created");
+    }
+
+    function joinCircleByCode() {
+      if (!state.profile) {
+        show("profile");
+        showToast("Create your profile before joining a circle");
+        return;
+      }
+      const input = document.getElementById("circle-code");
+      const code = input.value.trim().toUpperCase();
+      if (code.length !== 6) {
+        input.focus();
+        showToast("Enter the six-character invite code");
+        return;
+      }
+      joinSampleCircle();
+      state.circle.inviteCode = code;
+      render();
+      showToast(`Joined with code ${code}`);
+    }
+
+    function answerCircleActivity(questionIndex, choiceIndex) {
+      state.circleActivity.answers[questionIndex] = choiceIndex;
+      render();
+    }
+
+    function saveCircleActivity() {
+      const input = document.getElementById("circle-reflection");
+      const reflection = input?.value.trim() || "";
+      if (!reflection) {
+        input?.focus();
+        showToast("Add a short reflection before sharing");
+        return;
+      }
+      state.circleActivity.reflection = reflection;
+      state.circleActivity.submitted = true;
+      render();
+      showToast("Circle reflection shared");
+    }
+
+    function circleInviteText() {
+      const code = state.circle?.inviteCode || "MULK27";
+      return `Join my NIYYAH study circle: ${state.circle?.name || "Reflection Circle"}\n\nInvite code: ${code}\nhttps://niyyah.app/circle/${code}`;
+    }
+
+    async function shareCircleInvite(channel) {
+      const text = circleInviteText();
+      const code = state.circle?.inviteCode || "MULK27";
+      if (channel === "code") {
+        await navigator.clipboard.writeText(code);
+        showToast("Invite code copied");
+        return;
+      }
+      if (channel === "link") {
+        await navigator.clipboard.writeText(`https://niyyah.app/circle/${code}`);
+        showToast("Invite link copied");
+        return;
+      }
+      if (channel === "whatsapp") {
+        window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, "_blank", "noopener");
+        return;
+      }
+      if (navigator.share) {
+        try {
+          await navigator.share({ title: "Join my NIYYAH circle", text });
+        } catch {
+          // The user may close the system share sheet.
+        }
+      } else {
+        await navigator.clipboard.writeText(text);
+        showToast("Invite copied for Messages");
+      }
+    }
+
+    function submitCommunityReflection() {
+      const input = document.getElementById("community-response-text");
+      const response = input.value.trim();
+      if (!response) {
+        input.focus();
+        return;
+      }
+      const surahNumber = state.finishedSurahNumber || currentAyah().surahNumber;
+      state.communityReflections.unshift({
+        id: crypto.randomUUID ? crypto.randomUUID() : String(Date.now()),
+        surahNumber,
+        response,
+        timestamp: new Date().toISOString()
+      });
+      input.value = "";
+      render();
+      showToast("Anonymous reflection saved on this device");
+    }
+
+    function discussionShareText() {
+      const discussion = state.lastDiscussion || {
+        reference: currentAyah().reference,
+        prompt: "What lesson impacted you most?"
+      };
+      return `${discussion.reference}\n\n${discussion.prompt}\n\nNIYYAH — Understand the Qur'an one ayah at a time.`;
+    }
+
+    async function shareDiscussion(channel) {
+      const text = discussionShareText();
+      if (channel === "copy") {
+        await navigator.clipboard.writeText(text);
+        showToast("Discussion prompt copied");
+        return;
+      }
+      if (channel === "whatsapp") {
+        window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, "_blank", "noopener");
+        return;
+      }
+      if (navigator.share) {
+        try {
+          await navigator.share({ title: "NIYYAH reflection", text });
+        } catch {
+          // Closing the system share sheet is not an error the user needs to see.
+        }
+      } else {
+        await navigator.clipboard.writeText(text);
+        showToast(`${channel === "instagram" ? "Instagram" : "Message"} prompt copied`);
+      }
     }
 
     function showToast(message) {
@@ -1989,6 +3219,7 @@
       if (nextAyah.surahNumber !== ayah.surahNumber) {
         state.finishedSurahName = ayah.surahName;
         state.finishedSurahNumber = ayah.surahNumber;
+        state.finishedSurahs.add(ayah.surahNumber);
         render();
         show("finish");
       } else {
@@ -2037,6 +3268,65 @@
         return;
       }
 
+      const challengeDayButton = event.target.closest("[data-challenge-day]");
+      if (challengeDayButton) {
+        setChallengeDay(
+          Number(challengeDayButton.dataset.challengeDay),
+          challengeDayButton.dataset.challengeStatus
+        );
+        return;
+      }
+
+      const challengeButton = event.target.closest("[data-challenge-id]");
+      if (challengeButton) {
+        state.activeChallengeID = challengeButton.dataset.challengeId;
+        render();
+        return;
+      }
+
+      const journeyButton = event.target.closest("[data-journey]");
+      if (journeyButton) {
+        state.activeJourneyID = journeyButton.dataset.journey;
+        render();
+        showToast("Learning journey selected");
+        return;
+      }
+
+      const vocabularyFilterButton = event.target.closest("[data-vocab-filter]");
+      if (vocabularyFilterButton) {
+        state.vocabularyFilter = vocabularyFilterButton.dataset.vocabFilter;
+        renderVocabularyBank();
+        return;
+      }
+
+      const reviewWordButton = event.target.closest("[data-review-word]");
+      if (reviewWordButton) {
+        state.revealedWords.add(reviewWordButton.dataset.reviewWord);
+        renderVocabularyBank();
+        return;
+      }
+
+      const shareButton = event.target.closest("[data-share]");
+      if (shareButton) {
+        shareDiscussion(shareButton.dataset.share);
+        return;
+      }
+
+      const circleShareButton = event.target.closest("[data-circle-share]");
+      if (circleShareButton) {
+        shareCircleInvite(circleShareButton.dataset.circleShare);
+        return;
+      }
+
+      const circleQuizChoice = event.target.closest("[data-circle-question]");
+      if (circleQuizChoice) {
+        answerCircleActivity(
+          Number(circleQuizChoice.dataset.circleQuestion),
+          Number(circleQuizChoice.dataset.circleChoice)
+        );
+        return;
+      }
+
       const quizChoice = event.target.closest("[data-quiz-question]");
       if (quizChoice) {
         answerQuiz(Number(quizChoice.dataset.quizQuestion), Number(quizChoice.dataset.quizChoice));
@@ -2059,6 +3349,37 @@
       if (button.dataset.action === "entry-prev") moveEntry("previous");
       if (button.dataset.action === "continue") show("ayah");
       if (button.dataset.action === "start-selected-surah") show("ayah");
+      if (button.dataset.action === "open-learning") show("learning");
+      if (button.dataset.action === "open-circles") show("circles");
+      if (button.dataset.action === "open-vocabulary") show("vocabulary");
+      if (button.dataset.action === "open-profile") show("profile");
+      if (button.dataset.action === "back-journal") show("journal");
+      if (button.dataset.action === "create-circle") createCircle();
+      if (button.dataset.action === "join-circle-code") joinCircleByCode();
+      if (button.dataset.action === "join-sample-circle") joinSampleCircle();
+      if (button.dataset.action === "save-circle-activity") saveCircleActivity();
+      if (button.dataset.action === "create-profile") createProfile(false);
+      if (button.dataset.action === "use-fake-profile") createProfile(true);
+      if (button.dataset.action === "preview-apple-signin") {
+        showToast("Apple sign-in will connect through Supabase Auth");
+      }
+      if (button.dataset.action === "preview-google-signin") {
+        showToast("Google sign-in will connect through Supabase Auth");
+      }
+      if (button.dataset.action === "remove-preview-profile") {
+        state.profile = null;
+        state.circle = null;
+        render();
+        showToast("Signed out of preview");
+      }
+      if (button.dataset.action === "leave-circle") {
+        state.circle = null;
+        render();
+        showToast("Circle left");
+      }
+      if (button.dataset.action === "submit-community-reflection") submitCommunityReflection();
+      if (button.dataset.action === "save-word") saveActiveWord();
+      if (button.dataset.action === "favorite-word") toggleActiveWordFavorite();
       if (button.dataset.action === "continue-after-finish") {
         state.finishedSurahName = "";
         state.finishedSurahNumber = null;
@@ -2095,6 +3416,7 @@
       }
       if (button.dataset.action === "understand") {
         state.tafsirOpen = !state.tafsirOpen;
+        if (state.tafsirOpen) state.understandingViewed.add(currentAyah().id);
         render();
       }
       if (button.dataset.action === "toggle-tafsir-length") {
@@ -2127,8 +3449,15 @@
           date: new Date().toLocaleDateString(),
           savedAt: new Date().toISOString()
         });
+        state.reflectionDates = reflectionDateKeys();
+        const today = localDateKey();
+        if (!state.reflectionDates.includes(today)) state.reflectionDates.push(today);
         state.completed.add(ayah.id);
         state.finishedSurahNumber = ayah.surahNumber;
+        state.lastDiscussion = {
+          reference: ayah.reference,
+          prompt: `What lesson from ${ayah.reference} impacted you most, and how would you explain it to a friend?`
+        };
         document.getElementById("reflection-text").value = "";
         document.getElementById("action-text").value = "";
         document.getElementById("dua-text").value = "";
@@ -2136,7 +3465,7 @@
         state.tafsirExpanded = false;
         render();
         showToast("Reflection saved");
-        show("journal");
+        show("discuss");
       }
     });
 
@@ -2148,6 +3477,10 @@
       if (event.target?.id === "journal-search") {
         state.journalQuery = event.target.value;
         renderJournal();
+      }
+      if (event.target?.id === "vocab-search") {
+        state.vocabularyQuery = event.target.value;
+        renderVocabularyBank();
       }
     });
 
